@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software and include the commit used in your experiments."
+title: "Pterygium classification and segmentation with ConvNeXt V2"
+type: software
+authors:
+  - name: "Pterygium Classification and Segmentation contributors"
+repository-code: "https://github.com/miouluo/pterygium-classification-segmentation"
+license: AGPL-3.0-only
+keywords:
+  - pterygium
+  - medical image segmentation
+  - image classification
+  - ConvNeXt V2
