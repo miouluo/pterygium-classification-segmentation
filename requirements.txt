@@ -1,0 +1,16 @@
+# 与竞赛版本对应的 CUDA 11.8 构建。
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.4.1+cu118
+torchvision==0.19.1+cu118
+timm==1.0.15
+numpy==1.26.4
+pandas==2.2.3
+openpyxl==3.1.5
+pillow==10.4.0
+opencv-python==4.11.0.86
+scikit-learn==1.6.1
+medpy==0.5.2
+tensorboard==2.19.0
+tqdm==4.66.5
+matplotlib==3.10.0
+grad-cam==1.5.5
